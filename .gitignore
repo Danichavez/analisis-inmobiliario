@@ -1,0 +1,8 @@
+# Data files (download from Kaggle)
+data/*.csv
+data/*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
